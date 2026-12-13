@@ -58,12 +58,6 @@ html, body {
     text-shadow: 2px 2px 5px rgba(0,0,0,0.8); 
 }
 
-/* 2. Bagian Nama (Biru agak keunguan) */
-.highlight { 
-    color: #5f27cd; /* <--- Biru keunguan (Ganti angka ini kalau mau lebih biru) */
-    text-shadow: 0 0 20px rgba(95, 39, 205, 0.6); /* Efek cahaya biru keunguan */
-}
-
 .hero-content p { 
     max-width: 600px; 
     margin: 0 auto 2rem; 
@@ -331,10 +325,6 @@ footer {
     color: #d1d1d1;
 }
 
-.social-item img {
-    width: 70px;  
-    height: 70px; 
-}
 
 /* PAKSA WARNA BERUBAH */
 .hero-content h1 {
